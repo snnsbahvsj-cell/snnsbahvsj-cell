@@ -15,9 +15,7 @@
 ## About Me
 
 - 全栈开发，关注 **Java 后端**、**Vue 3 前端** 与 **三维 / GIS 数据可视化**
-- 正在打磨一套农业数字化平台：Spring Boot + Vue 3 + PostgreSQL / PostGIS + Cesium
-- 喜欢把复杂数据变成看得懂、点得动的界面
-- 持续学习中，欢迎交流与 Star ✨
+
 
 ## Tech Stack
 
